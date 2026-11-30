@@ -7,10 +7,9 @@ both reading and listening, with the English translation close by to keep you mo
 which keeps the cognitive load manageable for everyday use. You can click on any word or highlight any
 phrase to see its meaning and any context you need.
 
-This edition is for an intermediate learner who has just moved to New York. Instead of textbook Spanish or
-one country's dialect, it teaches the Spanish you'll hear around the city, and the people and cultures behind
-it: Puerto Rican and Nuyorican, Dominican, Mexican, Ecuadorian, Colombian, Central American, Venezuelan and
-more, plus the Spanglish everyone uses.
+This edition is for an intermediate learner who has just moved to New York. It teaches the Spanish you'll
+hear around the city, and the people and cultures behind it: Puerto Rican and Nuyorican, Dominican, Mexican,
+Ecuadorian, Colombian, Central American, Venezuelan and more, plus the Spanglish everyone uses.
 
 **How it works, briefly:** each morning a background job on your Mac asks Claude to write the day's
 lesson as structured data, built around the words you've marked as unknown and the level you've been
