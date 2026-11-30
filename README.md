@@ -92,6 +92,9 @@ teacher from Corona, Queens, keeps turning up. Now and then others drop in: Don 
 Bronx, Fermín the super, Valentina selling arepas by the subway. The story carries on from day to day, with
 scenes from everyday life in New York.
 
+<img src="docs/screenshots/lesson.png" width="720" alt="The top of a lesson: date, level B1, the title Las sobras del pavochón, the scene in Spanish and English, buttons, and the first lines between Nelson and Sam, labelled dominicano and neutral">
+
+
 - 🔊 Every line can be played aloud, or the whole conversation at once, each character in their own voice.
 - Tap **EN** on a line for its translation, or **English** to show them all.
 - Each line says where its Spanish comes from (dominicano, puertorriqueño, spanglish…). Local words have a dotted
@@ -104,11 +107,17 @@ says it (Dominican, Puerto Rican, Spanglish…) and the standard word if it's a 
 ask about a whole phrase. Everything you mark is saved, and comes back in later lessons until you mark it as
 learned.
 
+<img src="docs/screenshots/word.png" width="640" alt="'manito' marked in Nelson's line, with a popup: dominicano, bro, buddy, from 'hermanito', standard amigo">
+
+
 
 ### Jerga del día
 
 One slang word from the dialogue: what it means, who uses it, where it came from, another example, and how
 informal it is, so you know when you can use it.
+
+<img src="docs/screenshots/jerga.png" width="720" alt="Jerga del día: '¿Klk?', informal, used by Dominicans and now much of Latino New York, with its origin, an example and when it's fine to use">
+
 
 
 ### Cultura
@@ -117,11 +126,17 @@ A few sentences on the culture behind the scene, from bodegas and casitas to ecu
 coquito, the parades and Three Kings Day in El Barrio, moving between New York's communities, with a phrase
 to try.
 
+<img src="docs/screenshots/cultura.png" width="720" alt="Cultura: Thanksgiving con pernil, about pavochón, pernil and arroz con gandules on Puerto Rican and Dominican tables in New York">
+
+
 
 ### Grammar and questions
 
 A short grammar note about a structure from the conversation (the subjunctive, por and para, past tenses…),
 and three questions to check you followed it, including what people meant and not just what they said.
+
+<img src="docs/screenshots/grammar-questions.png" width="720" alt="A grammar note on the preterite and imperfect for telling what happened, followed by three comprehension questions">
+
 
 
 ### Writing
@@ -129,6 +144,9 @@ and three questions to check you followed it, including what people meant and no
 A short writing task tied to the story, a few sentences replying to one of the characters or saying what you
 think. It's corrected with short explanations of each change, including things that are right but don't sound
 natural, and shows how a friend in New York would say the same thing.
+
+<img src="docs/screenshots/writing.png" width="720" alt="A writing task: tell Nelson in 3-5 sentences how your Thanksgiving went, with word hints">
+
 
 
 ### Your words, and the level
@@ -141,10 +159,16 @@ easy. In the first few weeks your ratings quickly find the right level. After th
 months, once your ratings, marked words, answers and writing all show you're ready, and steps back down if
 lessons get too hard. The current level is shown next to the date.
 
+<img src="docs/screenshots/finish.png" width="720" alt="The end of a lesson: words marked, questions, writing, the too hard / just right / too easy rating, and buttons for Terminé and Otra conversación">
+
+
 
 From 7:00 each morning a reminder asks whether you want to open the lesson now (**¡Dale!**), later (**Más
 tarde**, it asks again in two hours) or not today (**Hoy no**). **☕ Otra conversación** writes another
 lesson whenever you want one.
+
+<img src="docs/screenshots/reminder.png" width="420" alt="The morning reminder: Español del día: Nueva York, ¡Buenos días! Today's conversation is ready: «Las sobras del pavochón». ¿Dale? with buttons Hoy no, Más tarde and ¡Dale!">
+
 
 ---
 
