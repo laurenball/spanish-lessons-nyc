@@ -1,0 +1,9 @@
+{
+  "morning_hour": 7,
+  "quiet_hour": 22,
+  "snooze_minutes": 120,
+  "start_level": "B1",
+  "voice": "kokoro",
+  "lesson_model": "",
+  "quick_model": "haiku"
+}
