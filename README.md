@@ -79,6 +79,13 @@ can also just open the bookmark.
 
 ## A lesson
 
+### The morning reminder
+
+From 7:00 each morning a reminder asks whether you want to open the lesson now (**¡Dale!**), later (**Más
+tarde**, it asks again in two hours) or not today (**Hoy no**).
+
+<img src="docs/screenshots/reminder.png" width="420" alt="The morning reminder: Español del día: Nueva York, ¡Buenos días! Today's conversation is ready: «Las sobras del pavochón». ¿Dale? with buttons Hoy no, Más tarde and ¡Dale!">
+
 ### The conversation
 
 Each lesson is a short scene from an ongoing story. Sam has just moved from Chicago to Bushwick, Brooklyn.
@@ -162,11 +169,7 @@ lessons get too hard. The current level is shown next to the date.
 
 
 
-From 7:00 each morning a reminder asks whether you want to open the lesson now (**¡Dale!**), later (**Más
-tarde**, it asks again in two hours) or not today (**Hoy no**). **☕ Otra conversación** writes another
-lesson whenever you want one.
-
-<img src="docs/screenshots/reminder.png" width="420" alt="The morning reminder: Español del día: Nueva York, ¡Buenos días! Today's conversation is ready: «Las sobras del pavochón». ¿Dale? with buttons Hoy no, Más tarde and ¡Dale!">
+**☕ Otra conversación** writes another lesson whenever you want one.
 
 
 ---
