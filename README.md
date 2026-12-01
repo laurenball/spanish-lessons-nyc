@@ -19,7 +19,8 @@ page on your own computer. Your words and progress stay on your Mac.
 It's the New York edition of [Español del día](https://github.com/laurenball/spanish-lessons), which teaches
 Buenos Aires Spanish. There's also a [Miami edition](https://github.com/laurenball/spanish-lessons-miami) for
 beginners. I've also built [Chinese lessons](https://github.com/laurenball/chinese-lessons) for a
-beginner learning Mandarin.
+beginner learning Mandarin, and [Português do dia](https://github.com/laurenball/portugues-lecciones) for a Spanish
+speaker learning Brazilian Portuguese.
 
 ---
 
