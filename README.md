@@ -87,6 +87,9 @@ half an hour of you starting to use it, at any time until 22:00. It asks whether
 now (**¡Dale!**), later (**Más tarde**, it asks again in two hours) or not today (**Hoy no**). Once you've
 opened the day's lesson, it stops asking.
 
+If you didn't open the last lesson, no new one is written the next day: the reminder offers that
+lesson again, so you never fall behind with a pile of unread lessons.
+
 <img src="docs/screenshots/reminder.png" width="420" alt="The morning reminder: Español del día: Nueva York, ¡Buenos días! Today's conversation is ready: «Las sobras del pavochón». ¿Dale? with buttons Hoy no, Más tarde and ¡Dale!">
 
 ### The conversation
